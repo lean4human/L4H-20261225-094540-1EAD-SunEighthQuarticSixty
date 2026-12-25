@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All three coefficient choices admit the all-zero tuple at zero.",
+      "clause": "inputs",
+      "conclusion": "The leading exponent is eight, the numerator coefficient is eleven and the denominator is sixty.",
+      "definitions": "Natural input includes zero and each witness can depend on the input.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural input includes zero and each witness can depend on the input.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified independently for all three permitted leading coefficients.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line nine. Natural input includes zero and each witness can depend on the input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All three coefficient choices admit the all-zero tuple at zero.",
+      "clause": "witness",
+      "conclusion": "The leading exponent is eight, the numerator coefficient is eleven and the denominator is sixty.",
+      "definitions": "Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified independently for all three permitted leading coefficients.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line nine. Four natural coordinates give exactly the nonnegative domain of each representation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All three coefficient choices admit the all-zero tuple at zero.",
+      "clause": "choices",
+      "conclusion": "The leading exponent is eight, the numerator coefficient is eleven and the denominator is sixty.",
+      "definitions": "The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified independently for all three permitted leading coefficients.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line nine. The finite membership guard permits every listed coefficient choice and no extra choices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All three coefficient choices admit the all-zero tuple at zero.",
+      "clause": "identity",
+      "conclusion": "The leading exponent is eight, the numerator coefficient is eleven and the denominator is sixty.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The coefficients and denominator are fixed per listed branch and the input is otherwise unrestricted.",
+      "nonvacuity": "Each listed case has the all-zero witness at zero and the residual or bitset check gives witnesses on the tested finite interval.",
+      "quantifiers": "Each natural input is quantified independently for all three permitted leading coefficients.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, line nine. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "afcf4dedb0c40e09e02f541db94fac15c140c32a38b35be7b7cf726f22238a87",
+  "repository": "lean4human/L4H-20261225-094540-1EAD-SunEighthQuarticSixty",
+  "reviewer_operation": "site-review-ZFMedtS2mg4GpeHb1fqos7T3qi_tg6B0vJfd2layDPo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against line nine of the pinned author edition and both translations. Each natural input is quantified independently for all three permitted leading coefficients. The leading exponent is eight, the numerator coefficient is eleven and the denominator is sixty. All three coefficient choices admit the all-zero tuple at zero.",
+  "source_digest": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
+  "target_id": "proposition"
+}

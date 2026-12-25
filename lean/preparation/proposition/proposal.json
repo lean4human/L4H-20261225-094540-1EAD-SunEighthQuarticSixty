@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "each n = 0,1,2,...",
+      "id": "inputs",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "witness",
+      "lean_fragment": "∃ x y z w : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a is among 1,2,5",
+      "id": "choices",
+      "lean_fragment": "∀ a : Nat, a ∈ ([1, 2, 5] : List Nat)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a*x^8 + y^2 + (11*z^4 + w^2)/60",
+      "id": "identity",
+      "lean_fragment": "60 * n = 60 * (a * x ^ 8 + y ^ 2) + 11 * z ^ 4 + w ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+  "reading": {
+    "en": {
+      "contribution": "The same weighted fourth power is paired with three distinct weights of the eighth power.",
+      "credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+      "motivation": "The denominator has three distinct prime factors.",
+      "statement": "Take any $a\\in\\{1,2,5\\}$. For every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$",
+      "title": "Eighth and fourth powers with a denominator of sixty"
+    },
+    "zh": {
+      "contribution": "同一个加权四次幂要分别与三种权重的八次幂搭配。",
+      "credit": "孙智伟在混合幂表示数列的评论中提出这些情形，修订记录保留了各组系数。",
+      "motivation": "分母含三个不同的素因子。",
+      "statement": "任取 $a\\in\\{1,2,5\\}$。对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$",
+      "title": "分母为六十的八次幂与四次幂表示问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-094540-1EAD-SunEighthQuarticSixty",
+  "review_scope": {
+    "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+    "correspondence": {
+      "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. Membership selects one allowed coefficient or ordered triple. The witnesses can depend on this choice and the input.",
+      "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+      "hypotheses": "An explicitly listed form and any nonnegative integer.",
+      "reviewer": "site-review-ZFMedtS2mg4GpeHb1fqos7T3qi_tg6B0vJfd2layDPo",
+      "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+      "source_statement": "Take any $a\\in\\{1,2,5\\}$. For every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+    "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+    "preparer": "site-publication-efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+    "reviewer": "site-review-ZFMedtS2mg4GpeHb1fqos7T3qi_tg6B0vJfd2layDPo",
+    "source_sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
+    "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line nine, Conjecture two, second part.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+    "revision": "efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+    "sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17"
+  },
+  "source_digest": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
+  "sources": {
+    "README.md": {
+      "sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef wishpool_target_prop : Prop :=\n  ∀ a : Nat, a ∈ ([1, 2, 5] : List Nat) →\n    ∀ n : Nat, ∃ x y z w : Nat,\n      60 * n = 60 * (a * x ^ 8 + y ^ 2) + 11 * z ^ 4 + w ^ 2\n",
+    "state": "preparing",
+    "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7"
+  },
+  "target_id": "proposition"
+}
