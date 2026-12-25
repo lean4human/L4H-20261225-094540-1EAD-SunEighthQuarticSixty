@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7",
-      "source": {
-        "revision": "efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
-        "path": "README.md",
-        "sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line nine, Conjecture two, second part.",
-        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
-      },
       "reading": {
         "en": {
           "statement": "Take any $a\\in\\{1,2,5\\}$. For every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "分母为六十的八次幂与四次幂表示问题",
           "value": "同一个加权四次幂要分别与三种权重的八次幂搭配。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+        "correspondence": {
+          "conclusion": "Four nonnegative integers realize this value for the chosen form.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Membership selects one allowed coefficient or ordered triple. The witnesses can depend on this choice and the input.",
+          "definitions": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+          "hypotheses": "An explicitly listed form and any nonnegative integer.",
+          "reviewer": "site-review-ZFMedtS2mg4GpeHb1fqos7T3qi_tg6B0vJfd2layDPo",
+          "scope": "This includes zero and has no cutoff. The last coordinate can be any nonnegative integer.",
+          "source_statement": "Take any $a\\in\\{1,2,5\\}$. For every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The input and all four variables are nonnegative integers. Each listed form has positive integer weights and denominator.",
+        "evidence": {
+          "audit_sha256": "40da1cd0592600807ee79b5999061ec337693c05d9053475e056b7f79202d60a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "afcf4dedb0c40e09e02f541db94fac15c140c32a38b35be7b7cf726f22238a87"
+        },
+        "nonvacuity": "Four zeros represent zero under every coefficient choice.",
+        "preparer": "site-publication-efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+        "reviewer": "site-review-ZFMedtS2mg4GpeHb1fqos7T3qi_tg6B0vJfd2layDPo",
+        "source_sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
+        "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line nine, Conjecture two, second part.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients.",
+        "revision": "efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+        "sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17"
+      },
+      "state": "ready",
+      "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7"
     }
   }
 }
