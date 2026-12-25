@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EAD-SunEighthQuarticSixty",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "eb7cdd426a72d791d00eb9011d9a6d6e5ad16c1722fdd96a4fe4c4b11e8b4be7",
+      "source": {
+        "revision": "efb56c0db7b1a7e92b1b48de9d1f94e9e8ae2b4f",
+        "path": "README.md",
+        "sha256": "fedf872f8c5df48f9be870c6e74511884d05538658fce2a108fffc0d07b8ac17",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, line nine, Conjecture two, second part.",
+        "prior_credit": "Zhi-Wei Sun posed these cases in the comments to his sequence on sums of mixed powers. His revision history records the choices of coefficients."
+      },
+      "reading": {
+        "en": {
+          "statement": "Take any $a\\in\\{1,2,5\\}$. For every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ satisfying\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$",
+          "title": "Eighth and fourth powers with a denominator of sixty",
+          "value": "The same weighted fourth power is paired with three distinct weights of the eighth power."
+        },
+        "zh": {
+          "statement": "任取 $a\\in\\{1,2,5\\}$。对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^8+y^2+\\frac{11z^4+w^2}{60}\\,?$$",
+          "title": "分母为六十的八次幂与四次幂表示问题",
+          "value": "同一个加权四次幂要分别与三种权重的八次幂搭配。"
+        }
+      }
+    }
+  }
 }
